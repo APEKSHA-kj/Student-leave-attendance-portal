@@ -1,0 +1,285 @@
+[hidden] {
+    display: none !important;
+}
+/* General Page Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Container */
+.login-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Box */
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.login-box h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.login-box p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* Form Labels */
+form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #334155;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Input Fields */
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #2563eb;
+}
+
+/* Login Button */
+form button {
+    width: 100%;
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #1d4ed8;
+}
+
+/* Message */
+#message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+
+
+
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+
+.dashboard-header {
+    background: #1e3a8a;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.dashboard-header p {
+    color: #dbeafe;
+}
+
+.dashboard-header button {
+    background: white;
+    color: #1e3a8a;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.dashboard-container h2 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.dashboard-container h3 {
+    color: #334155;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.dashboard-container main > section > p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* Tables */
+
+.dashboard-container table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.dashboard-container th {
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.dashboard-container td {
+    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+}
+
+.dashboard-container tr:hover {
+    background: #f8fafc;
+}
+
+/* Leave Application Form */
+
+#leaveForm {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 650px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+#leaveForm label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: bold;
+}
+
+#leaveForm input,
+#leaveForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#leaveForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#leaveForm button {
+    background: #2563eb;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#leaveForm button:hover {
+    background: #1d4ed8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .dashboard-container {
+        padding: 12px;
+    }
+
+    .dashboard-container table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+
+/* Faculty Action Buttons */
+button {
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
+
+button.approve-btn {
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 6px;
+    margin: 3px;
+}
+
+button.reject-btn {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 6px;
+    margin: 3px;
+}
+
+button.approve-btn:hover {
+    background-color: #15803d;
+}
+
+button.reject-btn:hover {
+    background-color: #b91c1c;
+}

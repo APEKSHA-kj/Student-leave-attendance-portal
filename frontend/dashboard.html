@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Attendance Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Student Leave & Attendance Portal</h1>
+                <p>Manage your attendance and leave requests</p>
+            </div>
+            <button id="logoutBtn">Logout</button>
+        </header>
+
+        <main>
+
+            <!-- Student Dashboard -->
+            <section id="studentDashboard">
+
+                <h2>Student Dashboard</h2>
+                <p id="studentWelcome">Welcome!</p>
+
+                <h3>My Attendance</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course</th>
+                            <th>Total Classes</th>
+                            <th>Present</th>
+                            <th>Attendance %</th>
+                        </tr>
+                    </thead>
+                    <tbody id="attendanceTable">
+                        <tr>
+                            <td colspan="4">Attendance data will appear here.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Apply for Leave</h3>
+
+                <form id="leaveForm">
+
+                    <label for="courseId">Select Course</label>
+<select id="courseId" required>
+    <option value="">Loading courses...</option>
+</select>
+
+                    <label>From Date</label>
+                    <input type="date" id="fromDate" required>
+
+                    <label>To Date</label>
+                    <input type="date" id="toDate" required>
+
+                    <label>Reason</label>
+                    <textarea id="reason"
+                        placeholder="Enter your reason"
+                        required></textarea>
+
+                    <button type="submit">Submit Leave Request</button>
+
+                </form>
+
+                <h3>My Leave Requests</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course</th>
+                            <th>From Date</th>
+                            <th>To Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaveTable">
+                        <tr>
+                            <td colspan="4">Your leave requests will appear here.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+
+            <!-- Faculty Dashboard -->
+            <section id="facultyDashboard">
+
+                <h2>Faculty Dashboard</h2>
+                <p id="facultyWelcome">Welcome!</p>
+
+                <h3>Leave Requests</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student</th>
+                            <th>Course</th>
+                            <th>From Date</th>
+                            <th>To Date</th>
+                            <th>Reason</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="facultyLeaveTable">
+                        <tr>
+                            <td colspan="6">Pending requests will appear here.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
