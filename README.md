@@ -1,19 +1,14 @@
  Student Leave & Attendance Management Portal
 
-A web-based application that helps students manage their attendance and submit leave requests, while allowing faculty members to review, approve, or reject those requests.
+A web-based application developed to simplify student attendance monitoring and leave management in an academic environment.
 
- Project Overview
-
-The Student Leave & Attendance Management Portal is developed to simplify attendance monitoring and leave management in an academic environment.
-
-Students can view their attendance records, apply for leave, and track request statuses. Faculty members can view submitted leave applications and approve or reject them.
+Students can view attendance records, submit leave applications, and track request statuses. Faculty members can review, approve, or reject student leave requests.
 
  Features
 
  Student Module
 - Student login and authentication.
-- View attendance records.
-- View attendance percentage.
+- View attendance records and attendance percentage.
 - Select courses from a dropdown.
 - Submit leave applications.
 - View leave request history.
@@ -36,10 +31,11 @@ Students can view their attendance records, apply for leave, and track request s
 | Database Connector | MySQL Connector/Python |
 | Environment Configuration | python-dotenv |
 | Code Editor | Visual Studio Code |
+| Version Control | Git and GitHub |
 
  Project Structure
 
-text
+```text
 Student-leave-attendance-portal/
 │
 ├── backend/
@@ -56,7 +52,6 @@ Student-leave-attendance-portal/
 │   ├── styles.css
 │   └── app.js
 │
-├── .env
 ├── .env.example
 ├── .gitignore
 └── README.md
@@ -67,7 +62,7 @@ Student-leave-attendance-portal/
  1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/APEKSHA-kj/Student-leave-attendance-portal.git
 ```
 
  2. Navigate to the project folder
@@ -82,10 +77,10 @@ cd Student-leave-attendance-portal
 python -m venv .venv
 ```
 
- 4. Activate the virtual environment (Windows PowerShell)
+ 4. Activate the virtual environment (Windows)
 
-```powershell
-.\.venv\Scripts\Activate.ps1
+```bash
+.venv\Scripts\activate
 ```
 
  5. Install dependencies
@@ -96,17 +91,13 @@ python -m pip install -r backend/requirements.txt
 
  6. Configure environment variables
 
-Create your `.env` file using `.env.example` as a reference.
+Create a `.env` file in the project root using `.env.example` as a reference.
 
-Configure your MySQL connection details using the variable names already defined in the example file.
+Update the MySQL connection details in the `.env` file.
 
  7. Set up the database
 
-Open MySQL and execute:
-
-```sql
-SOURCE path/to/Student-leave-attendance-portal/database/schema.sql;
-```
+Open MySQL Workbench, open `database/schema.sql`, and execute the SQL script.
 
  8. Insert sample data
 
@@ -120,17 +111,17 @@ python backend/seed.py
 python backend/app.py
 ```
 
- 10. Open in your browser
+ 10. Open the application
 
-```text
+Visit:
+
 http://127.0.0.1:5000
-```
 
  Sample Login Credentials
 
-For local demonstration (if the sample accounts are created by the seed script):
+For local demonstration, after running the sample data script:
 
-Student
+**Student**
 - Email: student@example.com
 - Password: Student@123
 
@@ -160,6 +151,4 @@ Student
 
 Core student and faculty workflows have been implemented and tested locally, including attendance display, leave submission, approval, and rejection.
 
-
-
-Developed as an academic project.
+**Developed as an academic project.**
